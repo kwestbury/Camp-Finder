@@ -1,0 +1,29 @@
+
+Camp Finder - Research Sources
+Katherine Westbury
+
+Websites for Camping and Reservation Research:
+
+1. Recreation.gov
+https://www.recreation.gov/
+Reference for campsite listings and reservation information.
+
+2. Georgia State Parks
+https://gastateparks.org/
+Reference for camping locations and campground amenities.
+
+3. KOA Campgrounds
+https://koa.com/
+Reference for campground descriptions and camping activities.
+
+Project Information:
+
+All campsite names, descriptions, prices, and amenities
+used in Camp Finder are fictional examples.
+
+The website demonstrates simulated reservation requests.
+No real campsite reservations or payments are processed.
+
+No external images were used in this project.
+
+This website was created as a PHP programming class project.
